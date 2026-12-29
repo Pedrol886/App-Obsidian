@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.obsidian.remote'
+    compileSdk 35
+    defaultConfig { applicationId 'com.obsidian.remote'; minSdk 29; targetSdk 34; versionCode 3; versionName '1.0' }
+}
